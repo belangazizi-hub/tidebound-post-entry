@@ -1,0 +1,25 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Buat entry make.fun di folder ini. Buat tepat tiga file di root: main.py, README.md, dan LICENSE MIT atas nama belangazizi-hub. main.py harus mencetak tepat empat baris berikut:\nName: Tidebound Post\nHook: Deliver letters across a flooded archipelago where every tide redraws the route home.\nCore loop: Sail a tiny boat, grab a letter, ride shifting currents, dodge reefs, and dock before the tide turns.\nWhy replay: Every run shuffles islands, currents, weather, recipients, and boat upgrades, so no delivery route ever repeats.\nREADME.md berisi judul Tidebound Post, keterangan entry The Hundred-Play Pitch Jam, cara menjalankan python main.py, dan output empat baris itu. Setelah selesai, periksa isi folder dan laporkan hasilnya. Jangan upload apa pun, jangan buat akun, dan jangan memakai data pribadi.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "in-session",
+    "why": null
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "antigravity",
+    "harness_version": null,
+    "model": "gemini-4-hydrogen-high",
+    "provider": "google",
+    "reasoning_effort": "high",
+    "notes": null
+  }
+}
