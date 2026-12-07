@@ -6,8 +6,8 @@
     "via": null
   },
   "system_prompt": {
-    "status": "in-session",
-    "why": null
+    "status": "withheld",
+    "why": "The Antigravity transcript does not include its system prompt."
   },
   "instructions": {
     "status": "none",
@@ -16,7 +16,7 @@
   "mcp_servers": [],
   "declared": {
     "harness": "antigravity",
-    "harness_version": null,
+    "harness_version": "2.38.0",
     "model": "gemini-4-hydrogen-high",
     "provider": "google",
     "reasoning_effort": "high",
