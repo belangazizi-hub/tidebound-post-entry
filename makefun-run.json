@@ -6,8 +6,8 @@
     "via": null
   },
   "system_prompt": {
-    "status": "withheld",
-    "why": "The Antigravity transcript does not include its system prompt."
+    "status": "uploaded",
+    "why": null
   },
   "instructions": {
     "status": "none",
@@ -21,5 +21,14 @@
     "provider": "google",
     "reasoning_effort": "high",
     "notes": null
-  }
+  },
+  "context": [
+    {
+      "name": "system-prompt.md",
+      "sha256": "2656db67f720da891881ff5152886abb1f4278116d5f7fe9d023934ef289ef32",
+      "bytes": 31827,
+      "role": "system-prompt",
+      "kind": "system-prompt"
+    }
+  ]
 }
